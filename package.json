@@ -1,0 +1,29 @@
+{
+  "name": "nicobot-framework",
+  "version": "1.0.0",
+  "description": "Open source WhatsApp bot framework for communities and support.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "pm2": "pm2 start index.js --name nicobot",
+    "logs": "pm2 logs nicobot",
+    "restart": "pm2 restart nicobot",
+    "stop": "pm2 stop nicobot"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "termux",
+    "community",
+    "support",
+    "open-source"
+  ],
+  "author": "Nico",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "pino": "latest"
+  }
+}
